@@ -1,0 +1,23 @@
+﻿.quick-ranges {
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 1rem;
+    flex-wrap: wrap;
+}
+
+    .quick-ranges button {
+        flex: 1;
+        padding: 8px 12px;
+        background-color: #007bff;
+        color: white;
+        border: none;
+        border-radius: 6px;
+        cursor: pointer;
+        font-size: 0.9rem;
+        transition: background-color 0.2s ease;
+    }
+
+        .quick-ranges button:hover {
+            background-color: #0056b3;
+        }

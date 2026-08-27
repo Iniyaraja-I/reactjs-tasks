@@ -1,0 +1,92 @@
+.bg-gradient-custom {
+    background: linear-gradient(to right, #b39ddb, #9575cd);
+}
+body {
+    width: 1883px;
+    height: 929px;
+    background:linear-gradient(to right, #b39ddb, #9575cd);
+}
+.login-card {
+    width: 400px;
+    height: 600px;
+    background: linear-gradient(to bottom right, #5e4cb4, #836fd2);
+}
+.input-group {
+    position: relative;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: stretch;
+    width: 83% !important;
+}
+.white-shape {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 130%;
+    height: 100%;
+    background: white;
+    clip-path: polygon(0 0, 38% 0, 72% 35%, -7% 106%, 0% 113%);
+    z-index: 1;
+}
+.position-relative.z-2.p-5 {
+    padding: 39px !important;
+    margin: 16px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 88% !important;
+    width: 85% !important;
+}
+.rounded-pill {
+    width: 100% !important;
+    height: 12%;
+    border-radius: var(--bs-border-radius-pill) !important;
+    box-shadow: -2px 2px 4px 1px #7746cd !important;
+}
+.text-primary {
+    font-size: 22px;
+    --bs-text-opacity: 1;
+    color: rgba(var(--bs-primary-rgb), var(--bs-text-opacity)) !important;
+}
+.media {
+    font-size: 22px;
+    font-weight: bold;
+}
+.icons {
+    width: 109%;
+    height: 100%;
+    display: flex;
+    gap: 3rem !important;
+    justify-content: center;
+    align-items: center;
+}
+
+.fa-instagram {
+    font-size: 20px;
+    cursor:pointer;
+}
+.fa-instagram:hover {
+    color:pink;
+}
+.fa-facebook-f {
+    font-size: 20px;
+    cursor: pointer;
+}
+.fa-facebook-f:hover{
+    color: pink;
+}
+.fa-twitter {
+    font-size: 20px;
+    cursor: pointer;
+}
+.fa-twitter:hover {
+    color: pink;
+}
+.bg-gradient-custom {
+    background: linear-gradient(to right, #bbb7ca, #7462cc) !important;
+}
+.text-danger.mt-3.fw-semibold {
+    width: 78%;
+    height: 5%;
+    text-align:left;
+}

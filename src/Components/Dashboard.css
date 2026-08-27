@@ -1,0 +1,97 @@
+﻿.body {
+    background: linear-gradient(to right, #b39ddb, #9575cd);
+}
+.table_cont {
+    display: flex;
+    margin: 0px 35px;
+    width: 97%;
+    height: 63%;
+    background: white;
+    align-items: center;
+    justify-content: center;
+    border-radius:10px;
+}
+div#root {
+    height: 929px;
+    width: 1893px;
+}
+.table-responsive {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    width: 100% !important;
+    height: 90% !important;
+    font-weight:unset !important;
+}
+.table-responsive table {
+    font-size: 1rem;
+    overflow: hidden;
+}
+
+.table-responsive thead th {
+     border: 1px solid gainsboro;
+     background-color: #8f7ec4;
+     color: #fff;
+     vertical-align: middle;
+     padding: 18px 12px;
+     font-size: 1.1rem;
+}
+
+.table-responsive tbody td {
+   padding: 29px 12px;
+   vertical-align: middle;
+   font-weight: 500;
+}
+
+.table-responsive tbody tr:hover {
+    background-color: #f3e5f5;
+}
+
+.table-responsive td:nth-child(4) {
+   font-weight: bold;
+   color: #2e7d32;
+}
+button.btn.btn-outline-success {
+    border: none;
+    font-size: 23px;
+}
+button.btn.btn-outline-success:hover {
+    background: none;
+    color: green; 
+}
+button.btn.btn-outline-dark {
+    border: none;
+    font-size: 23px;
+    color: red;
+}
+button.btn.btn-outline-dark:hover {
+     background:none;
+}
+.col-12.col-md-2.mb-4 {
+    width: 20%;
+}
+button.btn.btn-outline-secondary {
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    border: none;
+}
+.p-5.body {
+    width: 100%;
+    height: 30%;
+    padding: 1px 35px !important;
+}
+.card.text-center.shadow-sm.p-4 {
+    color: #8f7ec4;
+}
+.card.text-center .fw-bold {
+    font-size: 0.95rem;
+    color: #333;
+}
+.card.text-center.shadow-sm.p-4 {
+    transition: 0.3s ease;
+}
+
+.card.text-center.shadow-sm.p-4:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+}

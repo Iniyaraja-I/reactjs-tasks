@@ -1,0 +1,47 @@
+﻿.horizontal-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.horizontal-table th,
+.horizontal-table td {
+  border: 1px solid #ddd;
+  padding: 12px 15px;
+  text-align: center;
+  font-size: 20px;
+}
+
+tbody {
+    color: black;
+    background: #9dcbef;
+}
+.horizontal-table th {
+    background-color: #2f78b2;
+    color: white;
+}
+.table-image {
+  width: 100px;
+  border-radius: 8px;
+  border: 2px solid #ccc;
+  padding: 4px;
+}
+
+.view_container {
+    height: 95%;
+    width: 97%;
+}
+.close_icon {
+    float: right;
+    font-size: 23px;
+    color: black;
+    cursor: pointer;
+    margin-top: -11px;
+    transition: color 0.3s;
+}
+
+.close_icon:hover {
+    color: #ff4d4d;
+}
+

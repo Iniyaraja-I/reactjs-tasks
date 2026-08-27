@@ -1,0 +1,167 @@
+﻿body {
+    width: 1895px;
+    height: 926px;
+    background-color:aliceblue;
+}
+div#root {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+.header {
+    font-size: 30px;
+    width: 100%;
+    height: 6%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container {
+    border-radius: 10px;
+    display: flex;
+    width: 90%;
+    border: 2px solid gainsboro;
+    height: 92%;
+    align-items: flex-start;
+    justify-content: space-around;
+}
+.img_cont {
+    top: 2%;
+    position: relative;
+    display: flex;
+    background-color: #efefef;
+    border-radius: 10px;
+    border: 1px solid gainsboro;
+    width: 37%;
+    height: 88%;
+    justify-content: space-around;
+    align-items: center;
+    flex-direction: column;
+}
+img {
+    width: 70%;
+    height: 45%;
+    border: 5px solid gainsboro;
+    border-radius: 10px;
+}
+.select_image_text {
+    cursor: pointer;
+    font-size: 20px;
+}
+
+.form_cont {
+    top: 2%;
+    position: relative;
+    background-color: #efefef;
+    border-radius: 10px;
+    border: 1px solid gainsboro;
+    width: 56%;
+    height: 88%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    width: 85%;
+    gap: 15px;
+    height: 90%;
+}
+.fields {
+    display: flex;
+    width: 100%;
+    height: 13%;
+    justify-content: space-around;
+    align-items: center;
+}
+label {
+    width: 20%;
+    height: 30%;
+    font-size: 18px;
+    font-weight: bold;
+}
+.input {
+    padding: 10px;
+    font-size: 15px;
+    border: 1px solid gray;
+    border-radius: 6px;
+    width: 50%;
+}
+
+.datepicker {
+    font-size: 15px !important;
+    border: 1px solid gray;
+    width: 96% !important;
+    height: 19px;
+    font-size: 16px;
+    padding: 10px;
+    border-radius: 6px;
+}
+.react-datepicker-wrapper {
+    width: 100%;
+}
+.react-datepicker-popper {
+    z-index: 9999 !important;
+    position: absolute !important;
+}
+.date_field {
+    position: relative;
+    z-index: 10;
+    width: 52%;
+}
+
+.form button {
+    padding: 10px;
+    background-color: #1976d2;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 18px;
+    width: 15%;
+}
+
+.form button:hover {
+    background-color: #1565c0;
+}
+.error-border {
+    border: 1px solid red !important;
+    color: red;
+}
+
+.error-border::placeholder {
+    color: red;
+    opacity: 1;
+}
+.input {
+  color: black; 
+}
+
+.input:focus {
+  outline: none;
+  border-color: black;
+}
+.view {
+    position: absolute;
+    height: 88%;
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-end;
+}
+.view_btn {
+    background: #3aa33a;
+    font-size: 18px;
+    width: 100%;
+    height: 5%;
+    border: none;
+    border-radius: 5px;
+    color: white;
+}
+.view_btn:hover {
+  background-color: #0056b3;
+}
